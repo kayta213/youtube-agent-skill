@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "total": 100,
+  "note": "Twelve items totaling 100 points for a YouTube Channel homepage & viewing experience. Score honestly: most channels score 35-55 on first audit. Weighting prioritizes packaging cohesion, homepage first-impression conversion, and binge-session architecture over cosmetic tweaks.",
+  "items": [
+    {
+      "id": "banner_safe_zone",
+      "points": 10,
+      "full_marks": "2560x1440 banner with all critical text and value proposition inside the 1546x423 center safe zone so TV, desktop, and mobile never clip it. States who the channel helps and upload rhythm plainly.",
+      "common_fail": "Banner text cropped off on mobile edges, empty grey header, or generic 'Subscribe for weekly videos!' slogan."
+    },
+    {
+      "id": "name_handle_search",
+      "points": 10,
+      "full_marks": "Channel name and @handle are readable, sayable out loud, consistent across platforms, and paired cleanly with niche context where helpful.",
+      "common_fail": "Unpronounceable handle with stacked underscores/numbers or zero niche clarity."
+    },
+    {
+      "id": "avatar_36px",
+      "points": 8,
+      "full_marks": "800x800 channel icon stays instantly recognizable at 36px circular comment and mobile shelf crop: close-up face with clear contrast or crisp bold emblem, zero tiny text.",
+      "common_fail": "Microscopic wordmark logo, distant full-body shot, or low-contrast photo."
+    },
+    {
+      "id": "trailer_vs_spotlight",
+      "points": 10,
+      "full_marks": "Uses separate Channel Trailer for non-subscribers (fast 30-60s proof + channel promise) and Featured Video for returning subscribers (current flagship upload, updated regularly).",
+      "common_fail": "Empty channel page spotlight or an outdated 2022 'welcome to my channel' trailer."
+    },
+    {
+      "id": "homepage_shelves",
+      "points": 10,
+      "full_marks": "Homepage organized into intentional shelves (For You / Videos / Popular Videos / 2-3 curated topic playlists) that invite immediate second clicks instead of a raw upload dump.",
+      "common_fail": "Default empty shelf setup with only a single 'Uploads' row."
+    },
+    {
+      "id": "binge_playlists",
+      "points": 10,
+      "full_marks": "Three to six playlists named after outcomes ('Start Here: Fix Your Audio', '30-Day Code Builds') and ordered sequentially to drive multi-video watch sessions.",
+      "common_fail": "No playlists, or internal dumping grounds named 'Vlogs' and '2024'."
+    },
+    {
+      "id": "last_9_thumbnails",
+      "points": 10,
+      "full_marks": "Last 9 uploads on the Videos tab share recognizable visual grammar, clear 1-3 focal elements, mobile-36px legibility, and zero verbatim repetition of title text.",
+      "common_fail": "Wall-of-text thumbnails, raw unedited video frame stills, or completely erratic styles."
+    },
+    {
+      "id": "about_and_links",
+      "points": 8,
+      "full_marks": "First 100 characters of About clearly state who the channel serves and the promise; clickable custom links work (newsletter/site/socials) and a monitored business email is visible.",
+      "common_fail": "Empty About section, dead links, or no sponsor/business contact email."
+    },
+    {
+      "id": "shorts_to_long_bridge",
+      "points": 8,
+      "full_marks": "Shorts consistently point viewers to a matching Long-form upload using YouTube's Related Video bridge, turning swipe views into deep watch sessions.",
+      "common_fail": "Shorts living in an isolated silo with zero Related Video links."
+    },
+    {
+      "id": "upload_cadence",
+      "points": 6,
+      "full_marks": "Consistent recent activity on Videos or Shorts tab plus active creator replies/hearts on recent comment sections.",
+      "common_fail": "Multi-month silent gap without a Community post, or unanswered comment threads."
+    },
+    {
+      "id": "pinned_comment_funnel",
+      "points": 5,
+      "full_marks": "Recent videos carry an intentional Pinned Comment extending the value (resource link, follow-up question, or next-video bridge) instead of empty thanks.",
+      "common_fail": "No pinned comment at all, or 'Thanks for watching! Remember to subscribe!'"
+    },
+    {
+      "id": "end_screen_cards",
+      "points": 5,
+      "full_marks": "Final 15-20 seconds of long-form videos leave visual room for End Screen elements ('Best for viewer' + specific related upload) paired with a spoken handoff rather than a slow goodbye.",
+      "common_fail": "Talking over end-screen overlap or fading out with 'Thanks for watching!' so 90% leave before elements load."
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "version": "1.0",
+  "note": "26 hook formulas for YouTube Shorts. A YouTube Short competes inside the Shorts Feed where 'Viewed vs Swiped Away' decides whether distribution expands. You have under 3 seconds to stop the swipe: the spoken line and the on-screen text card fire together and should not be identical. Every formula here carries a template, a filled example, the on-screen line, what it is for, the trap, and a `match` regex. Walk them in `classify_order` (most specific first, case-insensitive).",
+  "rules": [
+    "Write the spoken hook and the on-screen card separately. On-screen text should be 6 words or fewer and land in frame 1.",
+    "Zero setup. Never open a Short with 'Hey guys', 'In today's Short', or 'Subscribe for Part 2'. Start at the sentence you would reach at second five.",
+    "Say the concrete number or constraint. '$18,000' or 'Rp 5 juta' beats 'a lot of money'.",
+    "Pair Shorts with a Related Video whenever a deeper long-form upload exists on the channel.",
+    "Earn the loop cleanly: echoing a keyword from beat 1 at the final second turns one view into 110%+ average percentage viewed."
+  ],
+  "hooks": [
+    {
+      "id": 1,
+      "name": "Cost Confession",
+      "template": "{Specific amount} is what {one mistake} cost me.",
+      "example": "$18,000 is what one missing clause cost me.",
+      "on_screen": "$18,000 MISTAKE",
+      "best_for": "High Viewed% and trust. Viewers stay when you put your own mistake on the table.",
+      "trap": "Abstract loss ('it cost me peace of mind'). Use actual money, hours, or views.",
+      "match": "(?:\\$|rp\\s?)\\d[\\d.,rbjtkm]*\\s+(?:is|was) what\\b|\\bcost (?:me|us|him|her|them)\\b|\\blost\\b[^.!?]{0,20}(?:\\$|rp\\s?)\\d|\\brugi\\s+(?:rp\\s?)?\\d"
+    },
+    {
+      "id": 2,
+      "name": "Negative Command",
+      "template": "Stop {common habit}. Do {specific alternative} instead.",
+      "example": "Stop uploading Shorts with blank first frames. Cut straight to the demo.",
+      "on_screen": "STOP BLANK OPENS",
+      "best_for": "Killing swipe-aways with a direct pattern interrupt.",
+      "trap": "Commanding something nobody actually does.",
+      "match": "^\\s*(?:stop|quit|never|don'?t|dont|jangan|berhenti)\\b[^.!?]{0,35}\\b(?:do|be|make|buy|use|start|say|post|upload|send|take|pakai|bikin|buat)?\\b|\\b(?:do not|don'?t|dont|never|jangan) (?:do|be|make|buy|use|start|say|post|upload)\\b"
+    },
+    {
+      "id": 3,
+      "name": "Nobody Tells You",
+      "template": "Nobody tells you that {uncomfortable truth about the goal}.",
+      "example": "Nobody tells you that 65% Viewed on Shorts still dies in the feed.",
+      "on_screen": "65% STILL DIES",
+      "best_for": "Earning non-subscriber attention by saying the quiet metric out loud.",
+      "trap": "Picking a cliché everybody repeats in comments.",
+      "match": "\\b(?:nobody|no one|nobody ever)\\s+(?:ever\\s+)?(?:tells|told|talks|talked|says|said|mentions|teaches)\\b|\\bwhat (?:nobody|no one) (?:tells|says)\\b|\\bgak ada yang (?:kasih tahu|bilang)\\b"
+    },
+    {
+      "id": 4,
+      "name": "The Replacement",
+      "template": "This {cheap/free tool} replaced the {expensive thing} costing {price}.",
+      "example": "This free script replaced the $1,500 monthly editor tool we used.",
+      "on_screen": "$1,500 -> $0",
+      "best_for": "Tool demos and cost breakdowns where price contrast hooks instantly.",
+      "trap": "Claiming a 100% replacement when it only handles 60% of the job.",
+      "match": "\\breplaced?\\b[^.!?]*(?:\\$|rp\\s?)\\d|(?:\\$|rp\\s?)\\d[^.!?]*\\breplaced?\\b|\\binstead of (?:paying|hiring)\\b|\\bganti\\b[^.!?]*(?:rp|\\$)\\d"
+    },
+    {
+      "id": 5,
+      "name": "Time Collapse",
+      "template": "This used to take {long time}. It takes {short time} now.",
+      "example": "Editing YouTube chapters used to take 40 minutes. Now it takes 90 seconds.",
+      "on_screen": "40 MIN -> 90 SEC",
+      "best_for": "Workflow demos where speed is visible on screen.",
+      "trap": "Unbelievable ratios ('10 hours to 1 second').",
+      "match": "\\bused to take\\b|\\bnow (?:it )?(?:only )?takes?\\b|\\btakes? (?:me )?\\d+\\s*(?:sec|second|min|minute|hour|hr|detik|menit|jam)\\b|\\bdulu (?:butuh|perlu)\\b"
+    },
+    {
+      "id": 6,
+      "name": "The Receipt",
+      "template": "I {did thing} for {N days}. Here are the real YouTube Studio numbers.",
+      "example": "I posted 30 Shorts in 30 days. Here is what happened to my long-form views.",
+      "on_screen": "30 DAYS. REAL STUDIO.",
+      "best_for": "Experiments backed by actual YouTube Studio screenshots.",
+      "trap": "Hiding the dashboard behind hype instead of showing the screen at second 2.",
+      "match": "\\bi\\s+\\w+(?:ed)?\\s+[^.!?]{0,30}\\bfor\\s+\\d+\\s+(?:days?|weeks?|months?|years?|hari|minggu|bulan)\\b|\\bhere (?:are|is) (?:the|my)\\b[^.!?]*\\bnumbers\\b"
+    },
+    {
+      "id": 7,
+      "name": "Wrong Way, Right Way",
+      "template": "You are {doing thing} wrong, and here is the one fix.",
+      "example": "You are putting the twist at the end of your Short, and that kills replay.",
+      "on_screen": "WHY REPLAY DIES",
+      "best_for": "Quick diagnostic teaching Shorts.",
+      "trap": "Sounding smug without immediately showing the working fix.",
+      "match": "\\b(?:big(?:gest)?|common|the) mistake\\b|\\bmistake (?:that|people|i)\\b|\\byou'?(?:re| are) doing\\b[^.!?]*\\bwrong\\b|\\bkesalahan\\b|\\bmasih salah\\b"
+    },
+    {
+      "id": 8,
+      "name": "Insider Leak",
+      "template": "I spent {N years} {inside field}. Here is what actually happens.",
+      "example": "I spent five years reviewing sponsor decks. Half get rejected in ten seconds.",
+      "on_screen": "5 YEARS INSIDE",
+      "best_for": "Instant authority without flashing fake credentials.",
+      "trap": "Generic insider claims everyone already assumes.",
+      "match": "\\bi (?:spent|worked|ran|was|have been)\\b[^.!?]*\\b\\d+\\s*\\+?\\s*years?\\b|\\bwe never (?:told|said|showed)\\b|\\b\\d+\\s+tahun\\s+(?:di|kerja|bikin)\\b"
+    },
+    {
+      "id": 9,
+      "name": "The Steal",
+      "template": "Steal this {artifact}. It took {time} to get right.",
+      "example": "Steal this three-line pinned comment. It doubled my newsletter clicks.",
+      "on_screen": "STEAL THIS COMMENT",
+      "best_for": "Templates, checklists, and scripts people replay to copy down.",
+      "trap": "Not showing the exact template cleanly on screen above the Shorts UI.",
+      "match": "^\\s*steal\\b|\\bsteal (?:this|these|my)\\b|^\\s*(?:here'?s|this is) (?:the|my) (?:exact|literal)\\b|\\btiru (?:ini|template)\\b"
+    },
+    {
+      "id": 10,
+      "name": "If This, Then Watch",
+      "template": "If your {specific metric} is stuck, the next {N seconds} fix it.",
+      "example": "If your Shorts stall at 400 views, check this one retention dip.",
+      "on_screen": "STUCK AT 400 VIEWS?",
+      "best_for": "Filtering straight to the viewer dealing with that exact problem.",
+      "trap": "Broad conditions ('If you want to succeed on YouTube').",
+      "match": "^\\s*(?:if|kalau|jika) (?:you|i|we|your|my|they|kamu|channel|video)\\b"
+    },
+    {
+      "id": 11,
+      "name": "Numbered With A Favourite",
+      "template": "{N} {things} that {outcome}. Number {k} saves the most time.",
+      "example": "Four YouTube Studio tabs I check every morning. Tab three catches flops early.",
+      "on_screen": "4 TABS. #3 MATTERS.",
+      "best_for": "Holding completion rate through the middle of a Short.",
+      "trap": "More than 5 items inside a 45-second Short.",
+      "match": "^\\s*(?:here are\\s+)?\\d+\\s+\\w+|\\bnumber \\d+\\b|\\b(?:three|four|five|tiga|empat|lima)\\s+\\w+\\s+(?:every|that|you|yang)\\b"
+    },
+    {
+      "id": 12,
+      "name": "The Objection",
+      "template": "\"{Exact objection}.\" Fine. Here is how it still works.",
+      "example": "\"Shorts hurt long-form views.\" Only if you forget this bridge.",
+      "on_screen": "\"SHORTS HURT LONG-FORM\"",
+      "best_for": "Disarming skepticism pulled directly from your comments.",
+      "trap": "Softening the objection instead of quoting how blunt commenters actually write it.",
+      "match": "^\\s*[\\\"“'][^\\\"”']{5,120}[\\\"”'][,.]?\\s*(?:fine|ok|okay|sure|right|only|here|tapi)"
+    },
+    {
+      "id": 13,
+      "name": "Before And After, On Screen",
+      "template": "{Old frame}. {New frame}. One change between them.",
+      "example": "This thumbnail got 2.4% CTR. This one got 7.8%. One object removed.",
+      "on_screen": "2.4% -> 7.8% CTR",
+      "best_for": "Visual transformations where the frame cut carries the hook.",
+      "trap": "Listing four changes so nobody believes which lever mattered.",
+      "match": "\\b(?:this|that) was\\b[^.!?]*[.!?]\\s*(?:this|that) is\\b|\\bbefore\\b[^.!?]*\\bafter\\b|\\bsebelum\\b[^.!?]*\\bsesudah\\b"
+    },
+    {
+      "id": 14,
+      "name": "The Callout",
+      "template": "{Specific group}, stop ignoring {specific mistake}.",
+      "example": "Indonesian solo devs: stop hiding your pricing until the DM.",
+      "on_screen": "SOLO DEVS: STOP HIDING PRICE",
+      "best_for": "Pulling in high-intent niche viewers and driving Shares.",
+      "trap": "Naming everyone ('Creators!').",
+      "match": "^\\s*(?:every|all|any)\\s+\\w+|^\\s*[a-z][\\w ]{2,28}(?:ers|ists|ors|ants|devs)\\b\\s*[,:]|^\\s*(?:attention|listen up|buat kalian|untuk kamu)\\b"
+    },
+    {
+      "id": 15,
+      "name": "The Flop Record",
+      "template": "My first {N} {attempts} flopped. Number {N+1} changed everything.",
+      "example": "My first 28 videos averaged 140 views. Video 29 hit 190,000.",
+      "on_screen": "28 FLOPS -> 190K",
+      "best_for": "Relatable proof stories that keep viewers waiting for what changed on N+1.",
+      "trap": "Saying 'I finally went viral' without naming the concrete packaging/edit change.",
+      "match": "\\bmy first\\s+\\d+\\b|\\bfirst\\s+\\d+\\s+(?:shorts?|videos?|uploads?|clients?|months?|video)\\b"
+    },
+    {
+      "id": 16,
+      "name": "The Comment Reply Hook",
+      "template": "\"{Exact viewer comment}?\" Here is the actual answer.",
+      "example": "\"How do you record crisp audio without a studio?\" Put the mic six inches away.",
+      "on_screen": "COMMENT REPLY",
+      "best_for": "YouTube Comment-to-Short sticker replies with built-in audience demand.",
+      "trap": "Answering a boring question nobody else cares about.",
+      "match": "^\\s*[\\\"“']?(?:how|what|what'?s|why|when|where|who|which|can|should|do|does|did|is|are|gimana|kenapa|apa|apakah)\\b[^?]{3,110}\\?"
+    },
+    {
+      "id": 17,
+      "name": "Head To Head",
+      "template": "{Option A} versus {Option B}. Here is which one actually won.",
+      "example": "USB mic versus $400 XLR mic. Can you hear the difference on a phone?",
+      "on_screen": "$50 USB vs $400 XLR",
+      "best_for": "Fast blind tests and comparison debates in comments.",
+      "trap": "Ending with 'both are great depending on your needs'.",
+      "match": "\\b(?:vs\\.?|versus)\\b|\\bdifferences? between\\b|\\bperbedaan\\b"
+    },
+    {
+      "id": 18,
+      "name": "Cold Open Demo",
+      "template": "{Already mid-action.} Watch what happens when {action}.",
+      "example": "Watch what happens to your average view duration when you cut the intro.",
+      "on_screen": "WATCH THE GRAPH",
+      "best_for": "Screen recordings, physical builds, code demos, and live edits.",
+      "trap": "Taking 7 seconds to reach the visual change.",
+      "match": "^\\s*watch (?:what|this|me)\\b|^\\s*(?:let me|lemme) show you\\b|^\\s*lihat (?:ini|apa yang)\\b"
+    },
+    {
+      "id": 19,
+      "name": "The Deadline / Platform Shift",
+      "template": "{Thing} changed on {date}. Fix {setting} before your next upload.",
+      "example": "YouTube Test & Compare scores Watch Time Share, not just clicks.",
+      "on_screen": "BEFORE YOU UPLOAD",
+      "best_for": "Platform mechanics, policy updates, and timely adjustments.",
+      "trap": "Fake urgency on evergreen trivia.",
+      "match": "\\bbefore (?:you|it|they|the|your next|sebelum)\\b[^.!?]*\\b(?:upload|post|change|changes|end|ends|close|closes)\\b|\\bchanges on\\b|\\bby 20\\d\\d\\b"
+    },
+    {
+      "id": 20,
+      "name": "Permission",
+      "template": "You do not need {expensive blocker}. You need {simpler lever}.",
+      "example": "You do not need a 4K camera. You need a $15 window light.",
+      "on_screen": "SKIP THE 4K CAMERA",
+      "best_for": "Removing gear/excuse friction in high-save Shorts.",
+      "trap": "Leaving out the practical substitute.",
+      "match": "\\byou (?:do not|don'?t|dont) need\\b|\\bstop (?:trying to|worrying about|waiting for)\\b|\\bkamu gak (?:butuh|perlu)\\b"
+    },
+    {
+      "id": 21,
+      "name": "Mid-Sentence Start",
+      "template": "{...and that is when {the turn}.}",
+      "example": "...and that is when the sponsor pulled $4,000 three hours before upload.",
+      "on_screen": "PULLED $4,000 AT 9AM",
+      "best_for": "Creator stories that feel like eavesdropping mid-crisis.",
+      "trap": "Never circling back to clarify context within 6 seconds.",
+      "match": "^\\s*(?:\\.\\.\\.|…)|^\\s*(?:and (?:that'?s|that is|then) when|so (?:he|she|they) (?:said|pulled|asked))\\b"
+    },
+    {
+      "id": 22,
+      "name": "Contrarian Flip",
+      "template": "{Common YouTube maxim, inverted.}",
+      "example": "High CTR can ruin your channel.",
+      "on_screen": "HIGH CTR RUINS REACH",
+      "best_for": "Comments and Shares when an inverted truth triggers double-takes.",
+      "trap": "Inverting something trivial nobody believes.",
+      "match": "^\\s*[A-Za-z][\\w' ]{2,34}\\b(?:finish|finishes|win|wins|lose|loses|ruin|ruins|beats?|is|are|can)\\s+(?:first|last|dead|wrong|right|better|ruin|hurt|overrated|underrated)\\b"
+    },
+    {
+      "id": 23,
+      "name": "The Statistic",
+      "template": "{N}% of {group} {surprising benchmark}.",
+      "example": "72% of your viewers leave in the first 30 seconds because of one sentence.",
+      "on_screen": "72% LEAVE AT 0:30",
+      "best_for": "Sharable benchmark hooks anchored in real Studio data or cited studies.",
+      "trap": "Inventing fake percentages.",
+      "match": "^\\s*\\d[\\d,.]*\\s?%|\\b\\d[\\d,.]*\\s?%\\s+of\\b|\\b\\d[\\d,.]*\\s?%\\s+penonton\\b"
+    },
+    {
+      "id": 24,
+      "name": "The Reveal",
+      "template": "This tiny {thing} fixes the biggest annoyance in {workflow}.",
+      "example": "This tiny browser extension strips AI slop out of your drafts in one click.",
+      "on_screen": "ONE-CLICK FIX",
+      "best_for": "Showing a physical gadget, UI toggle, or code utility live in second 1.",
+      "trap": "Showing the item without naming the pain it removes.",
+      "match": "^\\s*(?:so,?\\s+)?(?:this|these|here) (?:is|are)\\s+(?:the\\s+)?(?:new|tiny|weird|one)\\b|^\\s*this \\w+ (?:fixes|saves|cuts|strips)\\b"
+    },
+    {
+      "id": 25,
+      "name": "Someone Else's Result",
+      "template": "One small channel {specific anomaly} with just {tiny metric}.",
+      "example": "One 800-subscriber channel pulled 210,000 views using nothing but screen recordings.",
+      "on_screen": "800 SUBS -> 210K VIEWS",
+      "best_for": "Case studies when the proof belongs to another channel you analyzed.",
+      "trap": "Omitting who or what mechanism caused the outlier.",
+      "match": "\\bthere (?:was|is) (?:one|a|this)\\b|\\b(?:one|a) (?:tiny|small|solo|guy|girl|creator|channel|founder|student) (?:that |who )?(?:pulled|grew|made|built|went|got|hit)\\b"
+    },
+    {
+      "id": 26,
+      "name": "The Superlative",
+      "template": "The {fastest / worst / only} {thing} is {concrete answer}.",
+      "example": "The fastest way to kill a Short is opening with 'Hey guys'.",
+      "on_screen": "FASTEST WAY TO FLOP",
+      "best_for": "Crisp one-claim Shorts with zero fluff.",
+      "trap": "Following a huge superlative with boring advice like 'just be consistent'.",
+      "match": "^\\s*(?:the\\s+)?(?:fastest|quickest|best|worst|biggest|greatest|easiest|hardest|only|number one|#1|most important)\\s+\\w+|\\bthe (?:fastest|best|worst|biggest|greatest|only) way to\\b|\\bcara (?:tercepat|paling ampuh|terbaik)\\b"
+    }
+  ],
+  "classify_order": [
+    1,
+    23,
+    5,
+    4,
+    3,
+    15,
+    20,
+    7,
+    9,
+    26,
+    25,
+    24,
+    18,
+    17,
+    8,
+    6,
+    16,
+    12,
+    10,
+    2,
+    13,
+    19,
+    21,
+    22,
+    11,
+    14
+  ]
+}

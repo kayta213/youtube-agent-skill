@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "youtube-agent-skill",
+  "description": "The YouTube agent skill pack for Antigravity and Claude Code",
+  "owner": {
+    "name": "Alkhaya",
+    "url": "https://github.com/alkhayaadity"
+  },
+  "plugins": [
+    {
+      "name": "youtube-agent",
+      "description": "Thirteen skills that run a YouTube channel, including a 5-property title scorer, Shorts hook scorer, long/short beat sheet timer, description and chapter linter, outlier research tool, and a humanizer.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/alkhayaadity/youtube-agent-skill"
+    }
+  ]
+}

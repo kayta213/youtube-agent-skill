@@ -1,0 +1,13 @@
+{
+  "name": "youtube-agent",
+  "description": "Thirteen skills that run a YouTube channel: 24 title formulas with a 5-property title scorer, thumbnail concepts and Test & Compare briefs, long-form and Shorts beat sheets, 26 Shorts hooks, description and chapter linting, outlier swipe files, 100-point channel scoring, Community posts, weekly planning, comment triage, repurposing, Studio post-mortems, and a humanizer.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alkhaya",
+    "url": "https://github.com/alkhayaadity"
+  },
+  "homepage": "https://github.com/alkhayaadity/youtube-agent-skill",
+  "repository": "https://github.com/alkhayaadity/youtube-agent-skill",
+  "license": "MIT",
+  "keywords": ["youtube", "shorts", "thumbnails", "titles", "scripting", "humanizer", "creator", "analytics"]
+}

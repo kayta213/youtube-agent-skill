@@ -1,0 +1,279 @@
+{
+  "version": "1.0",
+  "note": "24 YouTube title formulas. A YouTube title never works alone: it is half of a two-part package with the thumbnail. The title creates the curiosity gap or states the premise; the thumbnail supplies visual proof or emotional contrast without repeating the title's words. Walk `classify_order` (most specific first, case-insensitive) when classifying collected titles.",
+  "rules": [
+    "Keep the core hook inside the first 40 characters and total length around 40-60 characters so Browse, Suggested, and mobile do not cut off the payoff around ~65 characters.",
+    "Never repeat the title text verbatim on the thumbnail. Title + Thumbnail must carry two different pieces of information.",
+    "No episode numbers, 'Part 1', or 'Vlog #12' at the front. Strangers on Browse skip titles that make them feel behind.",
+    "Numbers, constraints, and real proper nouns beat adjectives. '$420 camera' beats 'best budget camera'.",
+    "Never put #hashtags or ALL CAPS shouting in the title."
+  ],
+  "titles": [
+    {
+      "id": 1,
+      "name": "Cost / Time Reveal",
+      "template": "I Spent {Cost / Time} on {Thing} — Here's What Happened",
+      "example": "I Spent $1,400 Testing Cheap Studio Mics (Save Your Money)",
+      "thumb_angle": "Pile of mics with one highlighted in green and the rest crossed out; text: 'ONLY 1 GOOD'",
+      "best_for": "Browse and Search buyer-intent videos where real spend earns immediate trust.",
+      "trap": "Vague spend ('a lot of money') or failing to show receipts in the first 30 seconds.",
+      "match": "(?:\\$|rp\\s?)\\d[\\d.,]*(?:\\s*(?:k|m|rb|jt|ribu|juta))?\\s+(?:mistake|test|testing|on|to|vs|experiment)|\\bi spent\\s+(?:\\$|rp|\\d)|\\bcost me\\s+(?:\\$|rp|\\d)|\\bhabis\\s+(?:rp|\\d)|\\brugi\\s+(?:rp|\\d)"
+    },
+    {
+      "id": 2,
+      "name": "Extreme Experiment",
+      "template": "I {Did Extreme Constraint} for {N Days}",
+      "example": "I Coded Offline With Zero AI for 30 Days",
+      "thumb_angle": "Split screen Day 1 focused vs Day 30 whiteboard chaos; text: 'NO AI · 30 DAYS'",
+      "best_for": "Browse Home feed discovery where the constraint itself forces an unpredictable outcome.",
+      "trap": "A mild constraint nobody cares about ('I woke up at 7am for 3 days').",
+      "match": "\\bi (?:tried|lived|worked|coded|ran|used|posted|built|ate|went|quit|stopped|did)\\b[^:]{0,45}\\bfor\\s+\\d+\\s+(?:days?|weeks?|months?|hours?|hari|minggu|bulan|jam)\\b|\\b(?:selama|for)\\s+\\d+\\s+(?:hari|days?)\\b"
+    },
+    {
+      "id": 3,
+      "name": "I Tried X So You Don't Have To",
+      "template": "I Tested {N} {Things} So You Don't Have To",
+      "example": "I Tested 11 AI Note Apps So You Don't Have To",
+      "thumb_angle": "Grid of app icons with 10 greyed out and 1 glowing; text: 'ONLY 1 WORKS'",
+      "best_for": "Tool, software, gear, and workflow roundups with broad Browse + Search appeal.",
+      "trap": "Testing 3 things (too small) or giving every option a polite participation trophy.",
+      "match": "\\bso you don'?t have to\\b|\\bbiarkamu gak\\b|\\bbiargak usah\\b|\\bi tested\\s+\\d+\\b"
+    },
+    {
+      "id": 4,
+      "name": "Tested N Things (Cheapest to Most Expensive)",
+      "template": "I Tested {Category} From {$Low} to {$High}",
+      "example": "I Tested Desk Chairs From $49 to $1,800",
+      "thumb_angle": "Two chairs side-by-side with bold price tags '$49' vs '$1,800' and shock arrow.",
+      "best_for": "Visual side-by-side comparisons with massive price contrast.",
+      "trap": "Price range too narrow ($40 to $90) so the jump feels trivial.",
+      "match": "\\bfrom\\s+(?:\\$|rp\\s?)\\d[\\d.,kmbtrbj]*\\s+to\\s+(?:\\$|rp\\s?)\\d|\\bdari\\s+(?:rp\\s?)\\d[\\d.,rbjt]*\\s+(?:ke|sampai)\\s+(?:rp\\s?)\\d|\\bevery\\s+\\w+\\s+ranked\\b"
+    },
+    {
+      "id": 5,
+      "name": "How I Built / Achieved X Without Y",
+      "template": "How I {Built/Achieved Outcome} Without {Painful Prerequisite}",
+      "example": "How I Grew 40,000 Subscribers Without Posting Shorts",
+      "thumb_angle": "YouTube Studio subscriber curve rising smoothly; crossed-out Shorts logo; text: 'NO SHORTS'",
+      "best_for": "Tutorials and systems targeting viewers exhausted by standard advice.",
+      "trap": "Hidden caveat ('without paid ads' when you already had 500k followers elsewhere).",
+      "match": "\\bhow i\\s+\\w+[^|]{3,65}\\bwithout\\b|\\bcara\\s+(?:aku|saya|gue)?\\s*\\w+[^|]{3,65}\\btanpa\\b|\\bwithout\\s+(?:spending|paying|coding|ads|showing|camera|followers)\\b"
+    },
+    {
+      "id": 6,
+      "name": "Contrarian Mistake",
+      "template": "Stop {Common Advice} — Do This Instead",
+      "example": "Stop Optimizing Posting Times (Fix These 30 Seconds)",
+      "thumb_angle": "Retention graph plummeting at 0:15 with red circle; text: 'NOT THE CLOCK'",
+      "best_for": "Suggested traffic next to standard advice videos on the same topic.",
+      "trap": "Disagreeing for shock value without proving a real alternative in the video.",
+      "match": "^\\s*(?:stop|quit|why everything you know|jangan|berhenti)\\b[^.!?]{0,65}\\b(?:instead|wrong|lying|do this|fix|use this|salah|ganti|lakukan ini|pakai ini)\\b|\\bwhy\\s+\\w+\\s+(?:is|are) (?:wrong|a lie|broken|dead)\\b"
+    },
+    {
+      "id": 7,
+      "name": "The Hidden Reason",
+      "template": "The Real Reason Your {Thing} Isn't {Outcome}",
+      "example": "The Real Reason Your Videos Die at 300 Views",
+      "thumb_angle": "Studio view counter stuck at '304' with red arrow on thumbnail preview; text: 'CTR TRAP'",
+      "best_for": "Diagnosing a painful plateau your audience already complains about.",
+      "trap": "Delivering obvious generic tips ('be consistent') after promising a hidden reason.",
+      "match": "\\bthe (?:real|hidden|actual|quiet) reason\\b|\\balasan (?:sebenarnya|kenapa)\\b|\\bkenapa\\s+\\w+\\s+(?:sepi|gagal|anjlok|susah)\\b"
+    },
+    {
+      "id": 8,
+      "name": "Beginner to Result in N Days",
+      "template": "Learning {Hard Skill} From Scratch in {N Days}",
+      "example": "I Learned Blender 3D From Scratch in 14 Days",
+      "thumb_angle": "Day 1 ugly cube next to Day 14 lit render; text: 'DAY 1 -> DAY 14'",
+      "best_for": "Skill challenges and build logs where progress on screen carries the watch time.",
+      "trap": "Skipping the struggle on Days 2-5 so the transformation feels faked.",
+      "match": "\\bfrom (?:zero|scratch|0) to\\b|\\blearning\\s+\\w+[^.!?]{0,40}\\bin\\s+\\d+\\s+(?:days?|hours?|weeks?|hari|jam)\\b|\\b0\\s+to\\s+\\d|\\bdari nol\\b"
+    },
+    {
+      "id": 9,
+      "name": "Breakdown / Case Study",
+      "template": "How {Subject} Quietly {Achieved Specific Result}",
+      "example": "How One Solo Dev Quietly Makes $42K/Month With One Tool",
+      "thumb_angle": "Minimal product screenshot + revenue bar chart; text: '1 PERSON · $42K'",
+      "best_for": "Business, creator, engineering, and design breakdowns with high Browse curiosity.",
+      "trap": "Summary Wikipedia history instead of isolating the repeatable mechanism.",
+      "match": "\\bhow (?:one|a|this)\\s+\\w+[^.!?]{0,55}\\b(?:quietly|built|grew|made|turned|went from)\\b|\\bhow\\s+[A-Z][\\w]+\\s+(?:built|grew|made|won|beat|broke)\\b"
+    },
+    {
+      "id": 10,
+      "name": "Warning / Don't Do X",
+      "template": "Don't {Action} Until You Watch This ({Concrete Risk})",
+      "example": "Don't Buy the M4 MacBook Until You See This Thermal Test",
+      "thumb_angle": "Laptop with thermal camera red hotspot + temp readout '98C'; text: 'WAIT'",
+      "best_for": "Timely product warnings, policy changes, and costly purchase checkpoints.",
+      "trap": "Manufactured panic where the warning turns out to be a tiny nitpick.",
+      "match": "^\\s*(?:don'?t|do not|never|warning:|jangan|awas)\\b[^.!?]{0,55}\\b(?:until|before|sebelum|kalau gak mau)\\b"
+    },
+    {
+      "id": 11,
+      "name": "Cheap vs Expensive (Head-to-Head)",
+      "template": "{$Low Thing} vs {$High Thing}: {Sharp Question}?",
+      "example": "$25 Microphone vs $400 Studio Mic — Can You Hear It?",
+      "thumb_angle": "Split photo of budget vs pro mic with price labels '$25' vs '$400' and question mark.",
+      "best_for": "Gear, food, SaaS, travel, and tool face-offs with instant visual polarity.",
+      "trap": "Refusing to declare a clear winner at the end.",
+      "match": "\\b(?:vs\\.?|versus)\\b"
+    },
+    {
+      "id": 12,
+      "name": "If I Started Over From Zero",
+      "template": "If I Started {Goal} From Scratch in {Year}, I'd Do This",
+      "example": "If I Started Coding From Scratch in 2026, I'd Skip These 4 Things",
+      "thumb_angle": "Simple 3-box flowchart on dark board with 2 old boxes crossed out; text: '2026 PATH'",
+      "best_for": "Evergreen roadmap videos that refresh Search + Browse demand every year.",
+      "trap": "Giving a 15-item textbook syllabus instead of a ruthless sequence.",
+      "match": "\\bif i started\\b[^.!?]{0,45}\\b(?:over|from scratch|again|from 0|ulang|dari nol)\\b|\\bkalau (?:aku|mulai) dari nol\\b"
+    },
+    {
+      "id": 13,
+      "name": "The Uncomfortable Truth",
+      "template": "The Truth About {Desirable Thing} Nobody Tells You",
+      "example": "The Uncomfortable Truth About Full-Time YouTube",
+      "thumb_angle": "Creator staring at burnt-out timeline + payout dip; text: 'WHAT THEY HIDE'",
+      "best_for": "Behind-the-scenes reality checks for high-glamour niches.",
+      "trap": "Whining without concrete receipts, hours, or revenue splits.",
+      "match": "\\bthe (?:uncomfortable |brutal |honest |dark )?truth about\\b|\\bnobody tells you\\b|\\bfakta (?:pahit|sebenarnya)\\b|\\byang gak dikasih tahu\\b"
+    },
+    {
+      "id": 14,
+      "name": "Behind the Numbers (Income / Cost Breakdown)",
+      "template": "How Much {Scale / Platform} Actually Paid Me ({Scope})",
+      "example": "How Much 1,000,000 YouTube Shorts Views Actually Paid Me",
+      "thumb_angle": "Studio Analytics revenue card + crisp number overlay; text: '1M VIEWS = ???'",
+      "best_for": "Radical transparency videos with high Browse CTR across creator and business audiences.",
+      "trap": "Hiding the actual number until minute 9 or burying currency differences.",
+      "match": "\\bhow much\\b[^.!?]{0,45}\\b(?:actually )?(?:paid|earned|cost|made|gaji|bayar)\\b|\\bwhat\\s+\\d[\\d.,kmjt]*\\s+(?:views|subscribers|clients)\\s+(?:actually )?paid\\b|\\bberapa (?:gaji|penghasilan|bayaran)\\b"
+    },
+    {
+      "id": 15,
+      "name": "I Replaced X With Y",
+      "template": "I Replaced {Incumbent} With {Alternative} for {Time}",
+      "example": "I Replaced Photoshop With Photopea for 30 Days",
+      "thumb_angle": "Old logo in trash bin + new logo highlighted; text: '$0 vs $22/MO'",
+      "best_for": "Software switch tests, workflow migrations, and open-source challengers.",
+      "trap": "Not mentioning the dealbreaker bug you hit on Day 12.",
+      "match": "\\bi replaced\\b|\\bi ditched\\b|\\bi switched from\\b|\\bganti\\s+\\w+\\s+(?:pakai|ke|dengan)\\b"
+    },
+    {
+      "id": 16,
+      "name": "The One Small Change",
+      "template": "The One {Lever} That {Dramatic Result}",
+      "example": "The One Thumbnail Tweak That Took CTR From 3.1% to 8.4%",
+      "thumb_angle": "Two thumbnail variations with CTR tags '3.1%' vs '8.4%' and green arrow.",
+      "best_for": "High-specificity optimization stories with immediate before/after proof.",
+      "trap": "Claiming one tiny lever caused everything when you changed five things.",
+      "match": "\\bthe one\\s+\\w+\\s+(?:that|which)\\b|\\b(?:one|1) (?:small |simple |tiny )?(?:change|tweak|setting|habit|line|ubah|settingan)\\b"
+    },
+    {
+      "id": 17,
+      "name": "Lessons From N Years / Projects",
+      "template": "Everything I Learned After {N Years / N Projects} of {Thing}",
+      "example": "What 100 Client Audits Taught Me About Broken Funnels",
+      "thumb_angle": "100 folders/tabs visual + red X on top bottleneck; text: '100 AUDITS'",
+      "best_for": "Pattern synthesis once you actually have the volume to back the claim.",
+      "trap": "Listing shallow platitudes after '10 years' when 3 sharp patterns would land harder.",
+      "match": "\\bafter\\s+\\d+\\s+(?:years?|months?|videos?|projects?|clients?|audits?|tahun|video|proyek)\\b|\\beverything i learned\\b|\\bwhat\\s+\\d+\\s+\\w+\\s+taught me\\b"
+    },
+    {
+      "id": 18,
+      "name": "Live Audit / Teardown / Fix",
+      "template": "I Fixed {Someone's Broken Thing} in {Short Time}",
+      "example": "I Rebuilt a Subscriber's Terrible Landing Page in 15 Minutes",
+      "thumb_angle": "Cluttered BEFORE page on left, clean AFTER page on right; text: '15 MIN FIX'",
+      "best_for": "Design, code, video, audio, channel, and copy makeovers.",
+      "trap": "Being mean to the subscriber instead of ruthless on the problem.",
+      "match": "\\bi fixed\\b|\\bi rebuilt\\b|\\bi redesigned\\b|\\bfixing (?:a|my|your) subscriber\\b|\\bbedah\\s+(?:channel|desain|kode|iklan)\\b"
+    },
+    {
+      "id": 19,
+      "name": "The Brutally Honest Tier List",
+      "template": "Every {Category} Ranked From Worst to Best",
+      "example": "Every Python Web Framework Ranked (Honestly)",
+      "thumb_angle": "Clean S-tier / F-tier row with 2 recognizable logos placed starkly; text: 'NO MERCY'",
+      "best_for": "High-comment debate videos where viewers already hold strong loyalties.",
+      "trap": "Putting everything in A-tier and B-tier to avoid offending sponsors.",
+      "match": "\\branked\\b|\\btier list\\b|\\bworst to best\\b|\\bbest to worst\\b|\\burutan terbaik\\b"
+    },
+    {
+      "id": 20,
+      "name": "Curiosity Gap / Odd Specific Detail",
+      "template": "Why {Specific Odd Phenomenon} {Surprising Consequence}",
+      "example": "Why Every Cheap Cable Fails at the Exact Same Millimeter",
+      "thumb_angle": "Macro zoom on frayed cable strain-relief collar with red circle; text: '2MM FLAW'",
+      "best_for": "Science, engineering, tech, and culture rabbit-hole explainers.",
+      "trap": "Teasing an absurd mystery that takes 7 minutes to get to the actual point.",
+      "match": "^\\s*why\\s+(?:every|most|this|that|nobody|so many|kenapa)\\b"
+    },
+    {
+      "id": 21,
+      "name": "Direct Search Utility (How-To)",
+      "template": "How to {Specific Solved Problem} in {Time / Constraint} ({Year})",
+      "example": "How to Color Grade Log Footage in 6 Minutes (No Paid LUTs)",
+      "thumb_angle": "Flat grey log frame split against rich cinematic frame; text: '6 MIN · FREE'",
+      "best_for": "Evergreen YouTube Search traffic that pulls steady views for years.",
+      "trap": "Over-clever curiosity titles on a pure search tutorial where viewers want clarity.",
+      "match": "^\\s*(?:how to|cara)\\s+\\w+"
+    },
+    {
+      "id": 22,
+      "name": "The Overlooked Opportunity",
+      "template": "The {Underrated Tool / Niche} Nobody Is Using Yet",
+      "example": "The Free YouTube Feature Nobody Uses for Double Session Time",
+      "thumb_angle": "Zoomed Studio UI panel with obscured toggle and red arrow; text: 'FREE REACH'",
+      "best_for": "Feature discoveries, emerging tools, and non-obvious levers.",
+      "trap": "Calling a feature with 10 million daily users 'secret'.",
+      "match": "\\bnobody is (?:using|talking about|watching)\\b|\\bmost underrated\\b|\\byang jarang dipakai\\b|\\bfitur rahasia\\b"
+    },
+    {
+      "id": 23,
+      "name": "Playbook Reverse-Engineered",
+      "template": "I Studied {N} Top {Peers} — They All Do This",
+      "example": "I Analyzed 50 Breakout Channels Under 10K Subs",
+      "thumb_angle": "3 small channel graphs spiking vertically with shared trait highlighted; text: '50 CHANNELS'",
+      "best_for": "Research-backed syntheses that save viewers dozens of hours.",
+      "trap": "Analyzing 5 channels and pretending it is a statistical law.",
+      "match": "\\bi (?:studied|analyzed|analysed|watched|tracked|dissected)\\s+\\d+\\b|\\baku (?:riset|analisis|bedah)\\s+\\d+\\b"
+    },
+    {
+      "id": 24,
+      "name": "The Single Fatal Mistake",
+      "template": "The #{1} Mistake Killing Your {Metric}",
+      "example": "The #1 Mistake Killing Your First 30 Seconds on YouTube",
+      "thumb_angle": "Retention graph cliff at 0:12 with giant red X; text: 'FIX 0:12'",
+      "best_for": "Targeted fix videos where viewers immediately feel the pain in Studio.",
+      "trap": "Listing 7 mistakes after promising #1 in the title.",
+      "match": "\\bthe (?:#?1|single|biggest|one) mistake\\b|\\bmistake killing\\b|\\bkesalahan (?:terbesar|fatal|utama)\\b"
+    }
+  ],
+  "classify_order": [
+    3,
+    4,
+    11,
+    14,
+    15,
+    2,
+    8,
+    18,
+    23,
+    1,
+    5,
+    24,
+    6,
+    7,
+    10,
+    12,
+    13,
+    16,
+    17,
+    19,
+    22,
+    9,
+    21,
+    20
+  ]
+}

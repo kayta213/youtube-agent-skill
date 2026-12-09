@@ -1,0 +1,17 @@
+{
+  "name": "youtube-agent",
+  "displayName": "YouTube Agent",
+  "description": "Thirteen skills that run a YouTube channel: packaging-first titles scored across 24 formulas, thumbnail briefs and Test & Compare variants, long-form and Shorts beat sheets, 26 Shorts hooks, description and chapter linting, competitor outlier swipe files, 100-point channel audits, Community polls, weekly planning, comment triage, repurposing, Studio analytics post-mortems, and a humanizer.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alkhaya",
+    "url": "https://github.com/alkhayaadity"
+  },
+  "homepage": "https://github.com/alkhayaadity/youtube-agent-skill",
+  "repository": "https://github.com/alkhayaadity/youtube-agent-skill",
+  "suggestedPrompts": [
+    "Give me 5 YouTube title options across different formulas, score them, and pair the winner with a thumbnail brief",
+    "Time my YouTube script with re-hooks every 60-90s and lint the description with chapter timestamps",
+    "Audit my YouTube Studio metrics (CTR vs AVD) and build a packaging-first plan for next week"
+  ]
+}
