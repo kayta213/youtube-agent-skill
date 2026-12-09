@@ -5,10 +5,10 @@
   "version": "1.0.0",
   "author": {
     "name": "Alkhaya",
-    "url": "https://github.com/alkhayaadity"
+    "url": "https://github.com/kayta213"
   },
-  "homepage": "https://github.com/alkhayaadity/youtube-agent-skill",
-  "repository": "https://github.com/alkhayaadity/youtube-agent-skill",
+  "homepage": "https://github.com/kayta213/youtube-agent-skill",
+  "repository": "https://github.com/kayta213/youtube-agent-skill",
   "suggestedPrompts": [
     "Give me 5 YouTube title options across different formulas, score them, and pair the winner with a thumbnail brief",
     "Time my YouTube script with re-hooks every 60-90s and lint the description with chapter timestamps",

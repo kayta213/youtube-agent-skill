@@ -20,7 +20,7 @@ score, lint, and draft. You film and publish.
 Clone and link or copy into your Antigravity plugins or skills directory:
 
 ```bash
-git clone https://github.com/alkhayaadity/youtube-agent-skill.git
+git clone https://github.com/kayta213/youtube-agent-skill.git
 # As an Antigravity plugin (macOS/Linux):
 cp -r youtube-agent-skill ~/.gemini/config/plugins/youtube-agent
 # Or copy individual skill folders:
@@ -30,14 +30,14 @@ cp -r youtube-agent-skill/skills/yt-* ~/.gemini/config/skills/
 On Windows PowerShell:
 
 ```powershell
-git clone https://github.com/alkhayaadity/youtube-agent-skill.git
+git clone https://github.com/kayta213/youtube-agent-skill.git
 Copy-Item -Recurse youtube-agent-skill $env:USERPROFILE\.gemini\config\plugins\youtube-agent
 ```
 
 ### Claude Code
 
 ```bash
-git clone https://github.com/alkhayaadity/youtube-agent-skill.git
+git clone https://github.com/kayta213/youtube-agent-skill.git
 cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/
 ```
 
@@ -379,13 +379,13 @@ CONTRIBUTING.md                        Contribution guide for formulas, slop, an
 ## Attribution & Alkhaya Social Agent Skill Suite
 
 - **Attribution (MIT License):** Architecture, verification honesty, 3-pass humanizer / 5-check detection structure, and the base English slop lexicon are derived from Jake Schincariol's [`instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) (`Copyright (c) 2026 Jake Schincariol`, MIT License).
-- **Maintainer:** Built and maintained by **Alkhaya** ([github.com/alkhayaadity](https://github.com/alkhayaadity) | [lynk.id/al_zy](https://lynk.id/al_zy) | IG `@adityalkhaya` | TikTok `@zerovibecode` | YouTube `@mulaicodedari0`).
+- **Maintainer:** Built and maintained by **Alkhaya** ([github.com/kayta213](https://github.com/kayta213) | [lynk.id/al_zy](https://lynk.id/al_zy) | IG `@adityalkhaya` | TikTok `@zerovibecode` | YouTube `@mulaicodedari0`).
 - **Companion Repositories:**
-  - [`tiktok-agent-skill`](https://github.com/alkhayaadity/tiktok-agent-skill) (13 TikTok skills, `tt-*`)
-  - [`youtube-agent-skill`](https://github.com/alkhayaadity/youtube-agent-skill) (13 YouTube skills, `yt-*`)
-  - [`facebook-agent-skill`](https://github.com/alkhayaadity/facebook-agent-skill) (13 Facebook skills, `fb-*`)
-  - [`threads-agent-skill`](https://github.com/alkhayaadity/threads-agent-skill) (12 Meta Threads skills, `th-*`)
-  - [`instagram-agent-skill` (fork)](https://github.com/alkhayaadity/instagram-agent-skill) (upstream by Jake Schincariol)
+  - [`tiktok-agent-skill`](https://github.com/kayta213/tiktok-agent-skill) (13 TikTok skills, `tt-*`)
+  - [`youtube-agent-skill`](https://github.com/kayta213/youtube-agent-skill) (13 YouTube skills, `yt-*`)
+  - [`facebook-agent-skill`](https://github.com/kayta213/facebook-agent-skill) (13 Facebook skills, `fb-*`)
+  - [`threads-agent-skill`](https://github.com/kayta213/threads-agent-skill) (12 Meta Threads skills, `th-*`)
+  - [`instagram-agent-skill` (fork)](https://github.com/kayta213/instagram-agent-skill) (upstream by Jake Schincariol)
   - [`Bahasabening`](https://github.com/alkhayaadity/Bahasabening) (open-source Indonesian prompt & token compressor)
 
 ## License

@@ -4,10 +4,10 @@
   "version": "1.0.0",
   "author": {
     "name": "Alkhaya",
-    "url": "https://github.com/alkhayaadity"
+    "url": "https://github.com/kayta213"
   },
-  "homepage": "https://github.com/alkhayaadity/youtube-agent-skill",
-  "repository": "https://github.com/alkhayaadity/youtube-agent-skill",
+  "homepage": "https://github.com/kayta213/youtube-agent-skill",
+  "repository": "https://github.com/kayta213/youtube-agent-skill",
   "license": "MIT",
   "keywords": ["youtube", "shorts", "thumbnails", "titles", "scripting", "humanizer", "creator", "analytics"]
 }
