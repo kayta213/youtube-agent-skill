@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "note": "Lexicon used by humanize.py and detect.py. Preserves 18 invisible classes, 11 typographic substitutions, and core English slop replacements, followed by a YouTube-specific block targeting scripted AI intros, subscribe begging, and engagement boilerplate in English and Indonesian. Edit freely - it is meant to be yours.",
+  "note": "Lexicon used by humanize.py and detect.py for YouTube. Base 18 invisible character classes, 11 typographic rules, and English core slop adapted from instagram-agent-skill (MIT, Copyright (c) 2026 Jake Schincariol), extended by Alkhaya with YouTube boilerplate and Bahasa Indonesia AI-slop phrases. Edit freely.",
   "invisible": [
     {
       "cp": "U+200B",
@@ -1042,6 +1042,71 @@
       "find": "tonton sampai habis ya",
       "replace": "",
       "family": "youtube-id"
+    },
+    {
+      "find": "di era digital saat ini",
+      "replace": "sekarang",
+      "family": "openers"
+    },
+    {
+      "find": "di dunia yang serba cepat",
+      "replace": "sekarang",
+      "family": "openers"
+    },
+    {
+      "find": "tidak dapat dipungkiri bahwa",
+      "replace": "",
+      "family": "hedges"
+    },
+    {
+      "find": "tidak dapat dipungkiri",
+      "replace": "",
+      "family": "hedges"
+    },
+    {
+      "find": "perlu diketahui bahwa",
+      "replace": "",
+      "family": "hedges"
+    },
+    {
+      "find": "pada dasarnya",
+      "replace": "",
+      "family": "hedges"
+    },
+    {
+      "find": "secara keseluruhan",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "kesimpulannya",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "mari kita selami",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "simak selengkapnya di bawah ini",
+      "replace": "",
+      "family": "openers"
+    },
+    {
+      "find": "jangan lupa like komen dan share",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "tulis pendapatmu di kolom komentar",
+      "replace": "",
+      "family": "closers"
+    },
+    {
+      "find": "apakah kamu setuju",
+      "replace": "",
+      "family": "closers"
     }
   ],
   "structures": [

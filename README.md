@@ -366,13 +366,28 @@ skills/yt-reply/SKILL.md           Pinned Comment converters & comment triage
 skills/yt-repurpose/SKILL.md       two-way Long <-> Shorts & external asset repurposing
 skills/yt-audit/SKILL.md           YouTube Studio CTR vs AVD 2x2 post-mortem
 templates/voice.md                 channel voice & proof template
+templates/voice-id.md                  Bahasa Indonesia creator voice profile template
+tests/test_tools.py                    Automated unittest & CLI test suite
+.github/workflows/ci.yml               GitHub Actions CI (Python 3.10 & 3.12)
+CONTRIBUTING.md                        Contribution guide for formulas, slop, and tests
 ```
 
-## Credit
+## What Alkhaya Added
 
-Architecture and skill-pack design inspired by Jake Schincariol's
-[instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill).
+13 YouTube-native skills (`yt-title`, `yt-thumb`, `yt-script`, `yt-short`, `yt-desc`, `yt-viral`, `yt-channel`, `yt-community`, `yt-plan`, `yt-human`, `yt-reply`, `yt-repurpose`, `yt-audit`), 24 title formulas + 26 Shorts hook formulas, dual-mode `beats.py` (`--mode long` 150 wpm & `--mode short` 165 wpm), `0:00` chapter & 150-char description linter, 100-point channel rubric, bilingual English + Bahasa Indonesia (`EN + ID`) scoring & humanizer support, Windows UTF-8 safe stdlib Python, Antigravity plugin manifest (`plugin.json`), automated `unittest` suite, and GitHub Actions CI.
+
+## Attribution & Alkhaya Social Agent Skill Suite
+
+- **Attribution (MIT License):** Architecture, verification honesty, 3-pass humanizer / 5-check detection structure, and the base English slop lexicon are derived from Jake Schincariol's [`instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) (`Copyright (c) 2026 Jake Schincariol`, MIT License).
+- **Maintainer:** Built and maintained by **Alkhaya** ([github.com/alkhayaadity](https://github.com/alkhayaadity) | [lynk.id/al_zy](https://lynk.id/al_zy) | IG `@adityalkhaya` | TikTok `@zerovibecode` | YouTube `@mulaicodedari0`).
+- **Companion Repositories:**
+  - [`tiktok-agent-skill`](https://github.com/alkhayaadity/tiktok-agent-skill) (13 TikTok skills, `tt-*`)
+  - [`youtube-agent-skill`](https://github.com/alkhayaadity/youtube-agent-skill) (13 YouTube skills, `yt-*`)
+  - [`facebook-agent-skill`](https://github.com/alkhayaadity/facebook-agent-skill) (13 Facebook skills, `fb-*`)
+  - [`threads-agent-skill`](https://github.com/alkhayaadity/threads-agent-skill) (12 Meta Threads skills, `th-*`)
+  - [`instagram-agent-skill` (fork)](https://github.com/alkhayaadity/instagram-agent-skill) (upstream by Jake Schincariol)
+  - [`Bahasabening`](https://github.com/alkhayaadity/Bahasabening) (open-source Indonesian prompt & token compressor)
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Dual-copyright MIT License: `Copyright (c) 2026 Alkhaya` and `Portions derived from instagram-agent-skill, Copyright (c) 2026 Jake Schincariol`. See [LICENSE](LICENSE).
